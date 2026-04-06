@@ -1,0 +1,23 @@
+body{
+    background-color:#FAF4D3
+}
+p{
+    color:crimson;
+}
+h1{
+    color:#FAF4D3;
+    text-align: center;
+}
+.highlight{
+    background-color:#004643;
+}
+
+.little{
+    width: 100px;
+}
+
+.important{
+    border: dotted; 
+}
+
+h3{color:#0c1618 ;}
